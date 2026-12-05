@@ -1,0 +1,623 @@
+{
+  "name": "starship-f15",
+  "fps": 30,
+  "aspect": "16:9",
+  "size": [
+    1920,
+    1080
+  ],
+  "video_h": 850,
+  "through_line": "6-stage progress bar",
+  "show_progress_from": 3.4,
+  "stages": [
+    "המראה",
+    "הפרדה",
+    "מסלול",
+    "לוויינים",
+    "הבוסטר",
+    "החללית"
+  ],
+  "stage_rules": [
+    {
+      "stage": 0,
+      "active_at": 3.5,
+      "done_at": 15.4
+    },
+    {
+      "stage": 1,
+      "active_at": 15.7,
+      "done_at": 23.9
+    },
+    {
+      "stage": 2,
+      "active_at": 53.2,
+      "done_at": 53.8
+    },
+    {
+      "stage": 3,
+      "active_at": 54.6,
+      "done_at": 55.4
+    },
+    {
+      "stage": 4,
+      "failed_at": 24.6
+    },
+    {
+      "stage": 5,
+      "active_at": 75.1,
+      "done_at": 140.0
+    }
+  ],
+  "progress_gaps": [
+    [
+      97.55,
+      98.0
+    ]
+  ],
+  "fade_stars": {
+    "at": 97.45,
+    "dur": 0.55
+  },
+  "fade_black": {
+    "at": 162.9,
+    "dur": 0.6
+  },
+  "endcard": {
+    "seconds": 0
+  },
+  "intro": {
+    "at": 0.0,
+    "to": 3.15,
+    "rule": {
+      "y": 560,
+      "w": 220,
+      "delay": 0.35
+    },
+    "items": [
+      {
+        "he": "ניסוי סטארשיפ",
+        "y": 300,
+        "size": 52,
+        "weight": 500,
+        "delay": 0.15,
+        "color": "cream"
+      },
+      {
+        "text": "15",
+        "y": 360,
+        "size": 200,
+        "weight": 800,
+        "delay": 0.4,
+        "color": "gold"
+      },
+      {
+        "he": "מההמראה ועד התפיסה",
+        "y": 590,
+        "size": 40,
+        "weight": 500,
+        "delay": 0.65,
+        "color": "cream"
+      },
+      {
+        "text": "14.11",
+        "y": 655,
+        "size": 32,
+        "weight": 400,
+        "delay": 0.85,
+        "color": "dim"
+      }
+    ]
+  },
+  "closing": {
+    "at": 162.9,
+    "to": 163.53,
+    "lines": [
+      {
+        "he": "על בסיס עריכה של ⁦@future_is_space⁩",
+        "size": 40,
+        "weight": 500,
+        "color": "cream",
+        "step": 70
+      },
+      {
+        "he": "וידאו: SpaceX",
+        "size": 32,
+        "weight": 400,
+        "color": "dim",
+        "step": 56
+      }
+    ]
+  },
+  "music": {
+    "file": "song.mp3",
+    "start_s": 2.9,
+    "duck_db": -16,
+    "duck_at": 98.0,
+    "fade_in_s": 1.5,
+    "fade_out_s": 3.0,
+    "lufs": -14.0,
+    "true_peak": -1.0,
+    "key_moment_s": 139.867,
+    "key_moment_segment": "catch",
+    "versions": [
+      "music_from_start",
+      "drop_aligned"
+    ]
+  },
+  "segments": [
+    {
+      "id": "intro",
+      "frame_in": 0,
+      "frame_out": 106,
+      "layout": "still",
+      "audio": "music",
+      "title": "",
+      "lines": [],
+      "credit": "",
+      "stat": null,
+      "stage": null,
+      "no_original": true,
+      "no_original_reason": "intro graphic, no footage",
+      "fill": "starfield"
+    },
+    {
+      "id": "liftoff",
+      "frame_in": 106,
+      "frame_out": 466,
+      "layout": "land",
+      "audio": "music",
+      "title": "המראה",
+      "lines": [
+        "00:47 שעון ישראל, 14.11",
+        "כל 33 מנועי הרפטור הופעלו · ההמראה מסטארבייס, טקסס"
+      ],
+      "credit": "",
+      "stat": {
+        "kind": "count",
+        "target": 33,
+        "label": "מנועי רפטור",
+        "delay": 0.4,
+        "dur": 1.2
+      },
+      "stage": 0,
+      "no_original": false,
+      "no_original_reason": ""
+    },
+    {
+      "id": "sep",
+      "frame_in": 466,
+      "frame_out": 726,
+      "layout": "land",
+      "audio": "music",
+      "title": "הפרדה",
+      "lines": [
+        "הפרדה חמה ב־T+2:27, כ־2.5 דקות אחרי ההמראה",
+        "32 מנועים פעלו, ומנוע אחד בבוסטר כובה אחרי ההפרדה"
+      ],
+      "credit": "",
+      "stat": {
+        "kind": "text",
+        "value": "T+2:27",
+        "label": "הפרדה חמה",
+        "delay": 0.3,
+        "dur": 0.6
+      },
+      "stage": 1,
+      "no_original": false,
+      "no_original_reason": ""
+    },
+    {
+      "id": "no_catch",
+      "frame_in": 726,
+      "frame_out": 1079,
+      "layout": "land",
+      "audio": "music",
+      "title": "הבוסטר לא חזר הביתה",
+      "lines": [
+        "ביצועי המנועים מעט מתחת לתוכנית, ומעט חסר דלק (לפי מאסק)",
+        "התפיסה בוטלה והבוסטר נחת בים, במפרץ מקסיקו"
+      ],
+      "credit": "",
+      "stat": null,
+      "stage": 1,
+      "no_original": false,
+      "no_original_reason": ""
+    },
+    {
+      "id": "fts",
+      "frame_in": 1079,
+      "frame_out": 1440,
+      "layout": "portrait",
+      "audio": "music",
+      "title": "ריחוף וסיום טיסה",
+      "lines": [
+        "ריחף מעל המים והמנועים כבו",
+        "מערכת סיום הטיסה הופעלה · פיצוץ מבוקר כ־6.5 דקות אחרי ההמראה"
+      ],
+      "credit": "צילום מהחוף: Pedro Ascenbell",
+      "stat": {
+        "kind": "text",
+        "value": "6.5",
+        "label": "דקות עד הפיצוץ",
+        "delay": 0.3,
+        "dur": 0.8
+      },
+      "stage": 1,
+      "no_original": true,
+      "no_original_reason": "shore view, credited to Pedro Ascenbell"
+    },
+    {
+      "id": "fix",
+      "frame_in": 1440,
+      "frame_out": 1588,
+      "layout": "land",
+      "audio": "music",
+      "title": "התיקון הבא",
+      "lines": [
+        "כיבוי המנועים (MECO) מוקדם בכשנייה",
+        "ושיפור לרפטור V3.2, לפי מאסק"
+      ],
+      "credit": "",
+      "stat": null,
+      "stage": 1,
+      "no_original": true,
+      "no_original_reason": "booster-over-sea still, no SpaceX original"
+    },
+    {
+      "id": "orbit",
+      "frame_in": 1588,
+      "frame_out": 1932,
+      "layout": "land",
+      "audio": "music",
+      "title": "החללית במסלול",
+      "lines": [
+        "גובה של כ־270 ק״מ · 26 לווייני Starlink V3 שוחררו",
+        "מגן החום היה במצב טוב לחזרה (לפי צוות מגן החום של SpaceX)"
+      ],
+      "credit": "",
+      "stat": {
+        "kind": "dual",
+        "items": [
+          {
+            "target": 270,
+            "label": "ק״מ",
+            "delay": 0.3,
+            "dur": 1.2
+          },
+          {
+            "target": 26,
+            "label": "לווייני Starlink V3",
+            "delay": 0.6,
+            "dur": 2.0
+          }
+        ]
+      },
+      "stage": 3,
+      "no_original": false,
+      "no_original_reason": ""
+    },
+    {
+      "id": "israel",
+      "frame_in": 1932,
+      "frame_out": 2248,
+      "layout": "land",
+      "audio": "music",
+      "title": "מבט מהחללית אל ישראל",
+      "lines": [
+        "מצלמת החללית, מבט צפונה: ישראל באופק",
+        "14.11 בסביבות 19:01 שעון ישראל · כנראה ים המלח"
+      ],
+      "credit": "",
+      "stat": null,
+      "stage": 3,
+      "no_original": true,
+      "no_original_reason": "Israel still from the recap, no separate original"
+    },
+    {
+      "id": "return_go",
+      "frame_in": 2248,
+      "frame_out": 2479,
+      "layout": "land",
+      "audio": "music",
+      "title": "החזרה לסטארבייס",
+      "lines": [
+        "21:28 · בדיקת go אחרונה: כל הצוותים אישרו"
+      ],
+      "credit": "",
+      "stat": null,
+      "stage": 5,
+      "no_original": false,
+      "no_original_reason": ""
+    },
+    {
+      "id": "return_burn",
+      "frame_in": 2479,
+      "frame_out": 2716,
+      "layout": "land",
+      "audio": "music",
+      "title": "החזרה לסטארבייס",
+      "lines": [
+        "22:23 · בערת ירידה ממסלול, כ־10 שניות במנוע אחד",
+        "אחרי יותר מ־21 שעות במסלול"
+      ],
+      "credit": "",
+      "stat": null,
+      "stage": 5,
+      "no_original": false,
+      "no_original_reason": ""
+    },
+    {
+      "id": "return_entry",
+      "frame_in": 2716,
+      "frame_out": 2940,
+      "layout": "land",
+      "audio": "music",
+      "title": "החזרה לסטארבייס",
+      "lines": [
+        "22:58 · כניסה לאטמוספרה במהירות שמעל 26,000 קמ״ש"
+      ],
+      "credit": "",
+      "stat": {
+        "kind": "speed",
+        "target": 26000,
+        "label": "קמ״ש",
+        "delay": 0.2,
+        "dur": 1.8
+      },
+      "stage": 5,
+      "no_original": false,
+      "no_original_reason": ""
+    },
+    {
+      "id": "approach",
+      "frame_in": 2940,
+      "frame_out": 3830,
+      "layout": "split",
+      "audio": "original",
+      "title": "הגישה האחרונה למגדל בסטארבייס",
+      "lines": [
+        "כ־22.5 שעות אחרי ההמראה"
+      ],
+      "credit": "",
+      "stat": null,
+      "stage": 5,
+      "no_original": false,
+      "no_original_reason": ""
+    },
+    {
+      "id": "flip",
+      "frame_in": 3830,
+      "frame_out": 4196,
+      "layout": "full",
+      "audio": "original",
+      "title": "היפוך לאנכי ובערת הנחיתה",
+      "lines": [
+        "המנועים מאטים את החללית לריחוף"
+      ],
+      "credit": "",
+      "stat": null,
+      "stage": 5,
+      "no_original": false,
+      "no_original_reason": "",
+      "crop_schedule": [
+        {
+          "from": 127.533,
+          "to": 141.0,
+          "crop": [
+            0,
+            90,
+            1920,
+            778
+          ]
+        },
+        {
+          "from": 141.0,
+          "to": 141.8,
+          "crop": [
+            0,
+            272,
+            1920,
+            596
+          ]
+        },
+        {
+          "from": 141.8,
+          "to": 146.733,
+          "crop": [
+            0,
+            280,
+            1920,
+            588
+          ]
+        },
+        {
+          "from": 146.733,
+          "to": 148.6,
+          "crop": [
+            0,
+            272,
+            1920,
+            596
+          ]
+        },
+        {
+          "from": 148.6,
+          "to": 158.9,
+          "crop": [
+            0,
+            188,
+            1920,
+            680
+          ]
+        },
+        {
+          "from": 158.9,
+          "to": 163.6,
+          "crop": [
+            0,
+            90,
+            1920,
+            778
+          ]
+        }
+      ]
+    },
+    {
+      "id": "catch",
+      "frame_in": 4196,
+      "frame_out": 4406,
+      "layout": "full",
+      "audio": "original",
+      "title": "תפיסה!",
+      "lines": [
+        "זרועות המגדל (Mechazilla) תפסו את החללית"
+      ],
+      "credit": "",
+      "stat": null,
+      "stage": 5,
+      "no_original": false,
+      "no_original_reason": "",
+      "crop_schedule": [
+        {
+          "from": 127.533,
+          "to": 141.0,
+          "crop": [
+            0,
+            90,
+            1920,
+            778
+          ]
+        },
+        {
+          "from": 141.0,
+          "to": 141.8,
+          "crop": [
+            0,
+            272,
+            1920,
+            596
+          ]
+        },
+        {
+          "from": 141.8,
+          "to": 146.733,
+          "crop": [
+            0,
+            280,
+            1920,
+            588
+          ]
+        },
+        {
+          "from": 146.733,
+          "to": 148.6,
+          "crop": [
+            0,
+            272,
+            1920,
+            596
+          ]
+        },
+        {
+          "from": 148.6,
+          "to": 158.9,
+          "crop": [
+            0,
+            188,
+            1920,
+            680
+          ]
+        },
+        {
+          "from": 158.9,
+          "to": 163.6,
+          "crop": [
+            0,
+            90,
+            1920,
+            778
+          ]
+        }
+      ]
+    },
+    {
+      "id": "first",
+      "frame_in": 4406,
+      "frame_out": 4906,
+      "layout": "full",
+      "audio": "original",
+      "title": "התפיסה הראשונה",
+      "lines": [
+        "התפיסה הראשונה אי פעם של שלב עליון של סטארשיפ",
+        "כ־23:20 שעון ישראל"
+      ],
+      "credit": "",
+      "stat": null,
+      "stage": 5,
+      "no_original": false,
+      "no_original_reason": "",
+      "crop_schedule": [
+        {
+          "from": 127.533,
+          "to": 141.0,
+          "crop": [
+            0,
+            90,
+            1920,
+            778
+          ]
+        },
+        {
+          "from": 141.0,
+          "to": 141.8,
+          "crop": [
+            0,
+            272,
+            1920,
+            596
+          ]
+        },
+        {
+          "from": 141.8,
+          "to": 146.733,
+          "crop": [
+            0,
+            280,
+            1920,
+            588
+          ]
+        },
+        {
+          "from": 146.733,
+          "to": 148.6,
+          "crop": [
+            0,
+            272,
+            1920,
+            596
+          ]
+        },
+        {
+          "from": 148.6,
+          "to": 158.9,
+          "crop": [
+            0,
+            188,
+            1920,
+            680
+          ]
+        },
+        {
+          "from": 158.9,
+          "to": 163.6,
+          "crop": [
+            0,
+            90,
+            1920,
+            778
+          ]
+        }
+      ]
+    }
+  ]
+}
